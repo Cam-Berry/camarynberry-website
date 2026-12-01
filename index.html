@@ -127,15 +127,20 @@
 
   footer { padding: 32px 0; font-size: .9rem; color: var(--ink-2); }
   footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .cookie-link { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: pointer; }
+  .cookie-link:hover { color: var(--ink); }
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-T4CVG7DS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'GTM-T4CVG7DS');
+<link rel="stylesheet" href="assets/cookieconsent/cookieconsent.css">
+<link rel="stylesheet" href="assets/consent.css">
+<!-- Google Tag Manager: blocked until the visitor accepts analytics cookies (see assets/consent.js) -->
+<script type="text/plain" data-category="analytics">
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T4CVG7DS');
 </script>
+<!-- End Google Tag Manager -->
 </head>
 <body>
 
@@ -276,10 +281,12 @@
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Camaryn Berry Marketing Consulting</span>
-    <span>Aarhus, Denmark</span>
+    <span>Aarhus, Denmark · <button type="button" class="cookie-link" data-cc="show-preferencesModal">Cookie settings</button></span>
   </div>
 </footer>
 
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="assets/cookieconsent/cookieconsent.umd.js"></script>
+<script src="assets/consent.js"></script>
 </body>
 </html>

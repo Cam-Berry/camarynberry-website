@@ -1,0 +1,81 @@
+/* Brand styling for the cookie consent banner (CookieConsent v3).
+   Colours and type match the site: ink #0E0147, amber #FFBE59, paper #FBF8F3. */
+#cc-main {
+  --cc-font-family: "Inter", system-ui, sans-serif;
+  --cc-bg: #FBF8F3;
+  --cc-primary-color: #0E0147;
+  --cc-secondary-color: #4B4766;
+  --cc-link-color: #0E0147;
+  --cc-overlay-bg: rgba(14, 1, 71, .55);
+
+  --cc-btn-border-radius: 999px;
+  --cc-modal-border-radius: 14px;
+
+  --cc-btn-primary-bg: #0E0147;
+  --cc-btn-primary-color: #FFFFFF;
+  --cc-btn-primary-border-color: #0E0147;
+  --cc-btn-primary-hover-bg: #1F1166;
+  --cc-btn-primary-hover-color: #FFFFFF;
+  --cc-btn-primary-hover-border-color: #1F1166;
+
+  --cc-btn-secondary-bg: transparent;
+  --cc-btn-secondary-color: #0E0147;
+  --cc-btn-secondary-border-color: #0E0147;
+  --cc-btn-secondary-hover-bg: #0E0147;
+  --cc-btn-secondary-hover-color: #FFFFFF;
+  --cc-btn-secondary-hover-border-color: #0E0147;
+
+  --cc-separator-border-color: #E8E1D6;
+  --cc-section-category-border: #E8E1D6;
+
+  --cc-toggle-on-bg: #0E0147;
+  --cc-toggle-off-bg: #B9B4CC;
+  --cc-toggle-on-knob-bg: #FFBE59;
+  --cc-toggle-off-knob-bg: #FFFFFF;
+  --cc-toggle-enabled-icon-color: #0E0147;
+  --cc-toggle-disabled-icon-color: #B9B4CC;
+  --cc-toggle-readonly-bg: #E8E1D6;
+  --cc-toggle-readonly-knob-bg: #FFFFFF;
+  --cc-toggle-readonly-knob-icon-color: #E8E1D6;
+
+  --cc-cookie-category-block-bg: #FFF1D9;
+  --cc-cookie-category-block-border: #FFF1D9;
+  --cc-cookie-category-block-hover-bg: #FFE7BF;
+  --cc-cookie-category-block-hover-border: #FFE7BF;
+  --cc-cookie-category-expanded-block-bg: #FFF1D9;
+  --cc-cookie-category-expanded-block-hover-bg: #FFE7BF;
+
+  --cc-footer-bg: #F3EEE6;
+  --cc-footer-color: #4B4766;
+  --cc-footer-border-color: #E8E1D6;
+}
+
+/* Amber accent bar, as used on the site's eyebrows and portrait frame */
+#cc-main .cm,
+#cc-main .pm {
+  border: 1px solid #E8E1D6;
+  border-top: 4px solid #FFBE59;
+  box-shadow: 0 12px 40px rgba(14, 1, 71, .18);
+}
+
+#cc-main .cm__title,
+#cc-main .pm__title,
+#cc-main .pm__section-title {
+  font-family: "Montserrat", "Inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+#cc-main .cm__btn,
+#cc-main .pm__btn {
+  font-weight: 600;
+  font-size: .95rem;
+  padding: 12px 22px;
+}
+
+/* Keep content blocks at the site's card radius, not the pill button radius */
+#cc-main .pm__section,
+#cc-main .pm__section--toggle,
+#cc-main .pm__section--expandable {
+  border-radius: 14px;
+}
